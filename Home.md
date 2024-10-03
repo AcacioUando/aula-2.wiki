@@ -6,10 +6,6 @@ O NEEI gostaria de obter um orçamento para o desenvolvimento de um sistema de s
 
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneiro.
 
----
-
-## Links
-
 - [Lista de Utilizadores](Lista-de-Utilizadores) 
 - [Lista de Funcionalidades](Lista-de-Funcionalidades)
 
